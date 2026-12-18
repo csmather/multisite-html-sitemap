@@ -75,9 +75,8 @@ class MHS_Header_Search {
         $html .= '</form>';
         
         // Add inline CSS
+        // Poppins comes from Elementor (loaded locally on every site); no Google Fonts @import here.
         $html .= '<style>
-        @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap");
-        
         .mhs-global-search {
             position: relative;
             width: 100%;
